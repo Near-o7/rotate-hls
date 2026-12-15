@@ -20,6 +20,7 @@ Safari plays `.m3u8` playlists natively, but it can't rotate the picture. Videos
 - **Fixed controls** mode: Safari's native playback bar stays horizontal while the video is rotated.
 - The panel starts hidden and appears with a shortcut, so it stays out of the way.
 - Runs only on URLs ending in `.m3u8` and leaves every other page alone.
+- Available in English and Spanish: the app and the panel follow your system language, and fall back to English for any other language.
 - No dependencies, no build step for the JavaScript, and no network requests.
 
 ## Shortcuts
@@ -33,7 +34,7 @@ Safari plays `.m3u8` playlists natively, but it can't rotate the picture. Videos
 | Show or hide the panel | | ⌥G |
 | Toggle horizontal controls | Fixed controls | ⌥C |
 
-**Esc** exits fullscreen. The user guide is in Spanish: [`HLSGiro/LEEME.md`](HLSGiro/LEEME.md). The extension's interface is in Spanish as well.
+**Esc** exits fullscreen. A more detailed user guide is available in Spanish: [`HLSGiro/LEEME.md`](HLSGiro/LEEME.md).
 
 ## Requirements
 
@@ -85,11 +86,13 @@ HLSGiro/                Web extension (Manifest V3)
   giro.js               Panel, shortcuts and rotation logic
   giro.css
   images/               Extension icons
+  _locales/             Panel texts in English (en) and Spanish (es)
   LEEME.md              User guide (Spanish)
 macOS/                  macOS container app
   GiroHLSApp.swift      Window with instructions to enable the extension
   SafariWebExtensionHandler.swift
   Assets.xcassets/      App icon
+  Localizable.xcstrings App texts in English and Spanish
   generar-icono.swift   Draws the logo and generates every icon
 GiroHLS.xcodeproj       Xcode project (app + extension)
 ```

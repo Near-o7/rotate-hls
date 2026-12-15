@@ -16,17 +16,17 @@ private struct SafariSetupView: View {
     private let extensionIdentifier = "local.diego.girohls.extension"
     var body: some View {
         VStack(alignment: .leading, spacing: 16) {
-            Text("Giro HLS para Safari")
+            Text("Giro HLS for Safari")
                 .font(.title2.weight(.semibold))
-            Text("En Safari, abre Configuración → Desarrollador y activa «Permitir extensiones sin firmar».")
-            Text("En Configuración → Extensiones, activa «Giro HLS». Vuelve a permitir extensiones sin firmar cada vez que reinicies Safari.")
-            Button("Abrir configuración de extensiones") {
+            Text("In Safari, open Settings → Developer and turn on “Allow unsigned extensions”.")
+            Text("In Settings → Extensions, turn on “Giro HLS”. Allow unsigned extensions again every time you restart Safari.")
+            Button("Open Extensions Settings") {
                 SFSafariApplication.showPreferencesForExtension(withIdentifier: extensionIdentifier) { error in
                     if error != nil {
                         DispatchQueue.main.async {
                             let alert = NSAlert()
-                            alert.messageText = "Abre la configuración desde Safari"
-                            alert.informativeText = "En Safari, elige Configuración → Extensiones. Si Giro HLS aún no aparece, permite las extensiones sin firmar desde la pestaña Desarrollador."
+                            alert.messageText = String(localized: "Open the settings from Safari")
+                            alert.informativeText = String(localized: "In Safari, choose Settings → Extensions. If Giro HLS doesn’t appear yet, allow unsigned extensions from the Developer tab.")
                             alert.runModal()
                         }
                     }

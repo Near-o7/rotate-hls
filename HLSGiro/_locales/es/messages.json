@@ -1,0 +1,14 @@
+{
+  "extName": { "message": "Giro HLS" },
+  "extDescription": { "message": "Gira el vídeo de las playlists .m3u8 abiertas directamente en Safari." },
+  "toolbarLabel": { "message": "Rotación del vídeo" },
+  "rotateLeft": { "message": "Girar 90° a la izquierda" },
+  "rotateRight": { "message": "Girar 90° a la derecha" },
+  "angleLabel": { "message": "Ángulo de rotación" },
+  "resetOrientation": { "message": "Restablecer la orientación" },
+  "fullscreen": { "message": "Pantalla completa" },
+  "exitFullscreen": { "message": "Salir de pantalla completa" },
+  "fixedControls": { "message": "Controles fijos" },
+  "fixedControlsTitle": { "message": "Mantener los controles horizontales" },
+  "fullscreenError": { "message": "Safari no pudo cambiar el modo de pantalla completa." }
+}

@@ -1,8 +1,9 @@
 {
   "manifest_version": 3,
-  "name": "Giro HLS",
-  "description": "Gira el vídeo de las playlists .m3u8 abiertas directamente en Safari.",
-  "version": "1.5.0",
+  "name": "__MSG_extName__",
+  "default_locale": "en",
+  "description": "__MSG_extDescription__",
+  "version": "1.6.0",
   "icons": {
     "48": "images/icono-48.png",
     "96": "images/icono-96.png",

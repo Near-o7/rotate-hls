@@ -2,6 +2,8 @@
 
 Abre directamente en Safari una URL HTTP o HTTPS cuyo nombre termine en `.m3u8`. Las URLs con parámetros también funcionan. El panel de Giro HLS empieza oculto. Pulsa **⌥G** para mostrarlo u ocultarlo en la ventana.
 
+La app y el panel están en español y en inglés, y siguen el idioma del sistema: en español si macOS está en español, y en inglés en cualquier otro idioma.
+
 ## Cargar la extensión
 
 1. Abre **Safari → Configuración → Avanzado** y activa **Mostrar funciones para desarrolladores web**.

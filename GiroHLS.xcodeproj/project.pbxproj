@@ -14,6 +14,8 @@
 		70A001000000000000000006 /* GiroHLSExtension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 70A002000000000000000008; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		70A001000000000000000007 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 70A002000000000000000009; };
 		70A001000000000000000008 /* images in Resources */ = {isa = PBXBuildFile; fileRef = 70A00200000000000000000A; };
+		70A001000000000000000009 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 70A00200000000000000000B; };
+		70A00100000000000000000A /* _locales in Resources */ = {isa = PBXBuildFile; fileRef = 70A00200000000000000000C; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -49,6 +51,8 @@
 		70A002000000000000000008 = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = GiroHLSExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		70A002000000000000000009 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		70A00200000000000000000A = {isa = PBXFileReference; lastKnownFileType = folder; path = images; sourceTree = "<group>"; };
+		70A00200000000000000000B = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		70A00200000000000000000C = {isa = PBXFileReference; lastKnownFileType = folder; path = _locales; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
@@ -59,13 +63,13 @@
 		};
 		70A005000000000000000002 = {
 			isa = PBXGroup;
-			children = (70A002000000000000000001, 70A002000000000000000002, 70A002000000000000000003, 70A002000000000000000009, );
+			children = (70A002000000000000000001, 70A002000000000000000002, 70A002000000000000000003, 70A002000000000000000009, 70A00200000000000000000B, );
 			path = macOS;
 			sourceTree = "<group>";
 		};
 		70A005000000000000000003 = {
 			isa = PBXGroup;
-			children = (70A002000000000000000004, 70A002000000000000000005, 70A002000000000000000006, 70A00200000000000000000A, );
+			children = (70A002000000000000000004, 70A002000000000000000005, 70A002000000000000000006, 70A00200000000000000000A, 70A00200000000000000000C, );
 			path = HLSGiro;
 			sourceTree = "<group>";
 		};
@@ -107,9 +111,9 @@
 			isa = PBXProject;
 			buildConfigurationList = 70A00A000000000000000001;
 			compatibilityVersion = "Xcode 14.0";
-			developmentRegion = es;
+			developmentRegion = en;
 			hasScannedForEncodings = 0;
-			knownRegions = (es, Base, );
+			knownRegions = (en, es, Base, );
 			mainGroup = 70A005000000000000000001;
 			productRefGroup = 70A005000000000000000004;
 			projectDirPath = "";
@@ -122,13 +126,13 @@
 		70A006000000000000000003 = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
-			files = (70A001000000000000000003, 70A001000000000000000004, 70A001000000000000000005, 70A001000000000000000008, );
+			files = (70A001000000000000000003, 70A001000000000000000004, 70A001000000000000000005, 70A001000000000000000008, 70A00100000000000000000A, );
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		70A006000000000000000004 = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
-			files = (70A001000000000000000007, );
+			files = (70A001000000000000000007, 70A001000000000000000009, );
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
@@ -163,10 +167,10 @@
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				CODE_SIGN_IDENTITY = "-";
 				CODE_SIGN_STYLE = Manual;
-				CURRENT_PROJECT_VERSION = 150;
+				CURRENT_PROJECT_VERSION = 160;
 				ENABLE_APP_SANDBOX = YES;
 				MACOSX_DEPLOYMENT_TARGET = 13.0;
-				MARKETING_VERSION = 1.5.0;
+				MARKETING_VERSION = 1.6.0;
 				SDKROOT = macosx;
 				SWIFT_VERSION = 5.0;
 			};

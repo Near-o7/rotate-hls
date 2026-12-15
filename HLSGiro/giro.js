@@ -16,6 +16,12 @@
   page.hash = "";
   if (stream.href !== page.href) return;
 
+  // Texts come from _locales/ in the browser's language (English by default).
+  const i18n = globalThis.browser?.i18n ?? globalThis.chrome?.i18n;
+  function text(key) {
+    return i18n?.getMessage(key) || key;
+  }
+
   function initialize() {
     if (!video.videoWidth || !video.videoHeight || video.hasAttribute("data-hls-giro")) return;
     video.removeEventListener("loadedmetadata", initialize);
@@ -38,22 +44,36 @@
     toolbar.id = "hls-giro-tools";
     toolbar.hidden = true;
     toolbar.innerHTML = `
-      <div class="controls" role="group" aria-label="Rotación del vídeo">
-        <button type="button" data-action="left" aria-label="Girar 90° a la izquierda" title="Girar 90° a la izquierda (⌥←)">↶</button>
-        <button type="button" data-action="right" aria-label="Girar 90° a la derecha" title="Girar 90° a la derecha (⌥→)">↷</button>
-        <output aria-label="Ángulo de rotación">0°</output>
-        <button type="button" data-action="reset" aria-label="Restablecer la orientación" title="Restablecer la orientación (⌥0)">⟲</button>
-        <button type="button" data-action="fullscreen" aria-label="Pantalla completa" title="Pantalla completa (⌥F)">⛶</button>
-        <button type="button" data-action="fixed-controls" title="Mantener los controles horizontales (⌥C)">Controles fijos</button>
+      <div class="controls" role="group">
+        <button type="button" data-action="left">↶</button>
+        <button type="button" data-action="right">↷</button>
+        <output>0°</output>
+        <button type="button" data-action="reset">⟲</button>
+        <button type="button" data-action="fullscreen">⛶</button>
+        <button type="button" data-action="fixed-controls"></button>
       </div>
       <p class="status" role="status"></p>
     `;
+    toolbar.querySelector(".controls").setAttribute("aria-label", text("toolbarLabel"));
+    toolbar.querySelector("output").setAttribute("aria-label", text("angleLabel"));
+    describe("left", "rotateLeft", "⌥←");
+    describe("right", "rotateRight", "⌥→");
+    describe("reset", "resetOrientation", "⌥0");
+    describe("fullscreen", "fullscreen", "⌥F");
+    const fixedControlsButton = toolbar.querySelector('[data-action="fixed-controls"]');
+    fixedControlsButton.textContent = text("fixedControls");
+    fixedControlsButton.title = `${text("fixedControlsTitle")} (⌥C)`;
+
+    function describe(action, key, shortcut) {
+      const button = toolbar.querySelector(`[data-action="${action}"]`);
+      button.setAttribute("aria-label", text(key));
+      button.title = `${text(key)} (${shortcut})`;
+    }
     body.append(toolbar);
 
     const angleLabel = toolbar.querySelector("output");
     const status = toolbar.querySelector(".status");
     const fullscreenButton = toolbar.querySelector('[data-action="fullscreen"]');
-    const fixedControlsButton = toolbar.querySelector('[data-action="fixed-controls"]');
     const fixedControlsAvailable = installNativeControlsStyle();
     if (fixedControlsAvailable) {
       setFixedControls(true);
@@ -123,9 +143,7 @@
 
     function updateFullscreen() {
       const active = fullscreenElement() || videoIsFullscreen();
-      const label = active
-        ? "Salir de pantalla completa"
-        : "Pantalla completa";
+      const label = text(active ? "exitFullscreen" : "fullscreen");
       if (active) toolbar.hidden = true;
       fullscreenButton.setAttribute("aria-label", label);
       fullscreenButton.title = `${label} (⌥F)`;
@@ -151,7 +169,7 @@
           await enter.call(video);
         }
       } catch {
-        status.textContent = "Safari no pudo cambiar el modo de pantalla completa.";
+        status.textContent = text("fullscreenError");
         toolbar.hidden = false;
       }
     }

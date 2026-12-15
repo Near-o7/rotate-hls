@@ -1,0 +1,14 @@
+{
+  "extName": { "message": "Giro HLS" },
+  "extDescription": { "message": "Rotates the video of .m3u8 playlists opened directly in Safari." },
+  "toolbarLabel": { "message": "Video rotation" },
+  "rotateLeft": { "message": "Rotate 90° left" },
+  "rotateRight": { "message": "Rotate 90° right" },
+  "angleLabel": { "message": "Rotation angle" },
+  "resetOrientation": { "message": "Reset orientation" },
+  "fullscreen": { "message": "Fullscreen" },
+  "exitFullscreen": { "message": "Exit fullscreen" },
+  "fixedControls": { "message": "Fixed controls" },
+  "fixedControlsTitle": { "message": "Keep the controls horizontal" },
+  "fullscreenError": { "message": "Safari couldn't change the fullscreen mode." }
+}
