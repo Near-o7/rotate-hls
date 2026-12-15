@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Giro HLS",
+  "description": "Gira el vídeo de las playlists .m3u8 abiertas directamente en Safari.",
+  "version": "1.4.0",
+  "content_scripts": [
+    {
+      "matches": ["*://*/*.m3u8*", "*://*/*.M3u8*", "*://*/*.m3U8*", "*://*/*.M3U8*"],
+      "css": ["giro.css"],
+      "js": ["giro.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

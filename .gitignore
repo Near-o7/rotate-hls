@@ -1,0 +1,9 @@
+.DS_Store
+# Artefactos de compilación
+GiroHLS.app/
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+# Paquete generado a partir de HLSGiro/
+Giro-HLS-Safari.zip

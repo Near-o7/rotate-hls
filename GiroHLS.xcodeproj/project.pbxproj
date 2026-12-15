@@ -1,0 +1,198 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		70A001000000000000000001 /* GiroHLSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70A002000000000000000001; };
+		70A001000000000000000002 /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70A002000000000000000002; };
+		70A001000000000000000003 /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 70A002000000000000000004; };
+		70A001000000000000000004 /* giro.js in Resources */ = {isa = PBXBuildFile; fileRef = 70A002000000000000000005; };
+		70A001000000000000000005 /* giro.css in Resources */ = {isa = PBXBuildFile; fileRef = 70A002000000000000000006; };
+		70A001000000000000000006 /* GiroHLSExtension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 70A002000000000000000008; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		70A003000000000000000001 = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 70A008000000000000000001;
+			proxyType = 1;
+			remoteGlobalIDString = 70A007000000000000000002;
+			remoteInfo = GiroHLSExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		70A004000000000000000001 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (70A001000000000000000006, );
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		70A002000000000000000001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GiroHLSApp.swift; sourceTree = "<group>"; };
+		70A002000000000000000002 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		70A002000000000000000003 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Extension-Info.plist"; sourceTree = "<group>"; };
+		70A002000000000000000004 = {isa = PBXFileReference; lastKnownFileType = text.json; path = manifest.json; sourceTree = "<group>"; };
+		70A002000000000000000005 = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = giro.js; sourceTree = "<group>"; };
+		70A002000000000000000006 = {isa = PBXFileReference; lastKnownFileType = text.css; path = giro.css; sourceTree = "<group>"; };
+		70A002000000000000000007 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GiroHLS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		70A002000000000000000008 = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = GiroHLSExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		70A005000000000000000001 = {
+			isa = PBXGroup;
+			children = (70A005000000000000000002, 70A005000000000000000003, 70A005000000000000000004, );
+			sourceTree = "<group>";
+		};
+		70A005000000000000000002 = {
+			isa = PBXGroup;
+			children = (70A002000000000000000001, 70A002000000000000000002, 70A002000000000000000003, );
+			path = macOS;
+			sourceTree = "<group>";
+		};
+		70A005000000000000000003 = {
+			isa = PBXGroup;
+			children = (70A002000000000000000004, 70A002000000000000000005, 70A002000000000000000006, );
+			path = HLSGiro;
+			sourceTree = "<group>";
+		};
+		70A005000000000000000004 = {
+			isa = PBXGroup;
+			children = (70A002000000000000000007, 70A002000000000000000008, );
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		70A007000000000000000001 /* Giro HLS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 70A00A000000000000000002;
+			buildPhases = (70A006000000000000000001, 70A004000000000000000001, );
+			buildRules = ();
+			dependencies = (70A009000000000000000001, );
+			name = "Giro HLS";
+			productName = GiroHLS;
+			productReference = 70A002000000000000000007;
+			productType = "com.apple.product-type.application";
+		};
+		70A007000000000000000002 /* GiroHLSExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 70A00A000000000000000003;
+			buildPhases = (70A006000000000000000002, 70A006000000000000000003, );
+			buildRules = ();
+			dependencies = ();
+			name = GiroHLSExtension;
+			productName = GiroHLSExtension;
+			productReference = 70A002000000000000000008;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		70A008000000000000000001 = {
+			isa = PBXProject;
+			buildConfigurationList = 70A00A000000000000000001;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = es;
+			hasScannedForEncodings = 0;
+			knownRegions = (es, Base, );
+			mainGroup = 70A005000000000000000001;
+			productRefGroup = 70A005000000000000000004;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (70A007000000000000000001, 70A007000000000000000002, );
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		70A006000000000000000003 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (70A001000000000000000003, 70A001000000000000000004, 70A001000000000000000005, );
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		70A006000000000000000001 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (70A001000000000000000001, );
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		70A006000000000000000002 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (70A001000000000000000002, );
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		70A009000000000000000001 = {
+			isa = PBXTargetDependency;
+			target = 70A007000000000000000002;
+			targetProxy = 70A003000000000000000001;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		70A00B000000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 140;
+				ENABLE_APP_SANDBOX = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.4.0;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		70A00B000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Giro HLS";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				PRODUCT_BUNDLE_IDENTIFIER = local.diego.girohls;
+				PRODUCT_NAME = GiroHLS;
+			};
+			name = Release;
+		};
+		70A00B000000000000000003 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS/Extension-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Giro HLS";
+				PRODUCT_BUNDLE_IDENTIFIER = local.diego.girohls.extension;
+				PRODUCT_NAME = GiroHLSExtension;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		70A00A000000000000000001 = {isa = XCConfigurationList; buildConfigurations = (70A00B000000000000000001, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		70A00A000000000000000002 = {isa = XCConfigurationList; buildConfigurations = (70A00B000000000000000002, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		70A00A000000000000000003 = {isa = XCConfigurationList; buildConfigurations = (70A00B000000000000000003, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = 70A008000000000000000001;
+}
