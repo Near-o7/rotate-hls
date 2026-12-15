@@ -6,12 +6,12 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		70A001000000000000000001 /* GiroHLSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70A002000000000000000001; };
+		70A001000000000000000001 /* RotateHLSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70A002000000000000000001; };
 		70A001000000000000000002 /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70A002000000000000000002; };
 		70A001000000000000000003 /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 70A002000000000000000004; };
-		70A001000000000000000004 /* giro.js in Resources */ = {isa = PBXBuildFile; fileRef = 70A002000000000000000005; };
-		70A001000000000000000005 /* giro.css in Resources */ = {isa = PBXBuildFile; fileRef = 70A002000000000000000006; };
-		70A001000000000000000006 /* GiroHLSExtension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 70A002000000000000000008; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		70A001000000000000000004 /* rotate.js in Resources */ = {isa = PBXBuildFile; fileRef = 70A002000000000000000005; };
+		70A001000000000000000005 /* rotate.css in Resources */ = {isa = PBXBuildFile; fileRef = 70A002000000000000000006; };
+		70A001000000000000000006 /* RotateHLSExtension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 70A002000000000000000008; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		70A001000000000000000007 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 70A002000000000000000009; };
 		70A001000000000000000008 /* images in Resources */ = {isa = PBXBuildFile; fileRef = 70A00200000000000000000A; };
 		70A001000000000000000009 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 70A00200000000000000000B; };
@@ -24,7 +24,7 @@
 			containerPortal = 70A008000000000000000001;
 			proxyType = 1;
 			remoteGlobalIDString = 70A007000000000000000002;
-			remoteInfo = GiroHLSExtension;
+			remoteInfo = RotateHLSExtension;
 		};
 /* End PBXContainerItemProxy section */
 
@@ -41,14 +41,14 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		70A002000000000000000001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GiroHLSApp.swift; sourceTree = "<group>"; };
+		70A002000000000000000001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RotateHLSApp.swift; sourceTree = "<group>"; };
 		70A002000000000000000002 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
 		70A002000000000000000003 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Extension-Info.plist"; sourceTree = "<group>"; };
 		70A002000000000000000004 = {isa = PBXFileReference; lastKnownFileType = text.json; path = manifest.json; sourceTree = "<group>"; };
-		70A002000000000000000005 = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = giro.js; sourceTree = "<group>"; };
-		70A002000000000000000006 = {isa = PBXFileReference; lastKnownFileType = text.css; path = giro.css; sourceTree = "<group>"; };
-		70A002000000000000000007 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GiroHLS.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		70A002000000000000000008 = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = GiroHLSExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		70A002000000000000000005 = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = rotate.js; sourceTree = "<group>"; };
+		70A002000000000000000006 = {isa = PBXFileReference; lastKnownFileType = text.css; path = rotate.css; sourceTree = "<group>"; };
+		70A002000000000000000007 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RotateHLS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		70A002000000000000000008 = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = RotateHLSExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		70A002000000000000000009 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		70A00200000000000000000A = {isa = PBXFileReference; lastKnownFileType = folder; path = images; sourceTree = "<group>"; };
 		70A00200000000000000000B = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
@@ -70,7 +70,7 @@
 		70A005000000000000000003 = {
 			isa = PBXGroup;
 			children = (70A002000000000000000004, 70A002000000000000000005, 70A002000000000000000006, 70A00200000000000000000A, 70A00200000000000000000C, );
-			path = HLSGiro;
+			path = RotateHLS;
 			sourceTree = "<group>";
 		};
 		70A005000000000000000004 = {
@@ -82,25 +82,25 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		70A007000000000000000001 /* Giro HLS */ = {
+		70A007000000000000000001 /* Rotate HLS */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 70A00A000000000000000002;
 			buildPhases = (70A006000000000000000001, 70A006000000000000000004, 70A004000000000000000001, );
 			buildRules = ();
 			dependencies = (70A009000000000000000001, );
-			name = "Giro HLS";
-			productName = GiroHLS;
+			name = "Rotate HLS";
+			productName = RotateHLS;
 			productReference = 70A002000000000000000007;
 			productType = "com.apple.product-type.application";
 		};
-		70A007000000000000000002 /* GiroHLSExtension */ = {
+		70A007000000000000000002 /* RotateHLSExtension */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 70A00A000000000000000003;
 			buildPhases = (70A006000000000000000002, 70A006000000000000000003, );
 			buildRules = ();
 			dependencies = ();
-			name = GiroHLSExtension;
-			productName = GiroHLSExtension;
+			name = RotateHLSExtension;
+			productName = RotateHLSExtension;
 			productReference = 70A002000000000000000008;
 			productType = "com.apple.product-type.app-extension";
 		};
@@ -167,10 +167,10 @@
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				CODE_SIGN_IDENTITY = "-";
 				CODE_SIGN_STYLE = Manual;
-				CURRENT_PROJECT_VERSION = 160;
+				CURRENT_PROJECT_VERSION = 200;
 				ENABLE_APP_SANDBOX = YES;
 				MACOSX_DEPLOYMENT_TARGET = 13.0;
-				MARKETING_VERSION = 1.6.0;
+				MARKETING_VERSION = 2.0.0;
 				SDKROOT = macosx;
 				SWIFT_VERSION = 5.0;
 			};
@@ -181,10 +181,10 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "Giro HLS";
+				INFOPLIST_KEY_CFBundleDisplayName = "Rotate HLS";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
-				PRODUCT_BUNDLE_IDENTIFIER = local.diego.girohls;
-				PRODUCT_NAME = GiroHLS;
+				PRODUCT_BUNDLE_IDENTIFIER = local.rotatehls;
+				PRODUCT_NAME = RotateHLS;
 			};
 			name = Release;
 		};
@@ -194,9 +194,9 @@
 				APPLICATION_EXTENSION_API_ONLY = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "macOS/Extension-Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "Giro HLS";
-				PRODUCT_BUNDLE_IDENTIFIER = local.diego.girohls.extension;
-				PRODUCT_NAME = GiroHLSExtension;
+				INFOPLIST_KEY_CFBundleDisplayName = "Rotate HLS";
+				PRODUCT_BUNDLE_IDENTIFIER = local.rotatehls.extension;
+				PRODUCT_NAME = RotateHLSExtension;
 				SKIP_INSTALL = YES;
 			};
 			name = Release;

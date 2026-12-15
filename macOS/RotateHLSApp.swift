@@ -3,9 +3,9 @@ import SafariServices
 import SwiftUI
 
 @main
-struct GiroHLSApp: App {
+struct RotateHLSApp: App {
     var body: some Scene {
-        Window("Giro HLS", id: "safari-setup") {
+        Window("Rotate HLS", id: "safari-setup") {
             SafariSetupView()
         }
         .windowResizability(.contentSize)
@@ -13,20 +13,20 @@ struct GiroHLSApp: App {
 }
 
 private struct SafariSetupView: View {
-    private let extensionIdentifier = "local.diego.girohls.extension"
+    private let extensionIdentifier = "local.rotatehls.extension"
     var body: some View {
         VStack(alignment: .leading, spacing: 16) {
-            Text("Giro HLS for Safari")
+            Text("Rotate HLS for Safari")
                 .font(.title2.weight(.semibold))
             Text("In Safari, open Settings → Developer and turn on “Allow unsigned extensions”.")
-            Text("In Settings → Extensions, turn on “Giro HLS”. Allow unsigned extensions again every time you restart Safari.")
+            Text("In Settings → Extensions, turn on “Rotate HLS”. Allow unsigned extensions again every time you restart Safari.")
             Button("Open Extensions Settings") {
                 SFSafariApplication.showPreferencesForExtension(withIdentifier: extensionIdentifier) { error in
                     if error != nil {
                         DispatchQueue.main.async {
                             let alert = NSAlert()
                             alert.messageText = String(localized: "Open the settings from Safari")
-                            alert.informativeText = String(localized: "In Safari, choose Settings → Extensions. If Giro HLS doesn’t appear yet, allow unsigned extensions from the Developer tab.")
+                            alert.informativeText = String(localized: "In Safari, choose Settings → Extensions. If Rotate HLS doesn’t appear yet, allow unsigned extensions from the Developer tab.")
                             alert.runModal()
                         }
                     }

@@ -5,7 +5,7 @@
 
   const body = document.body;
   const video = body?.querySelector(":scope > video");
-  if (!video || video.hasAttribute("data-hls-giro")) return;
+  if (!video || video.hasAttribute("data-hls-rotate")) return;
 
   // WebKit's media document points its own video element at the document URL.
   const source = video.currentSrc || video.src;
@@ -23,7 +23,7 @@
   }
 
   function initialize() {
-    if (!video.videoWidth || !video.videoHeight || video.hasAttribute("data-hls-giro")) return;
+    if (!video.videoWidth || !video.videoHeight || video.hasAttribute("data-hls-rotate")) return;
     video.removeEventListener("loadedmetadata", initialize);
     video.removeEventListener("resize", initialize);
     addRotationControls();
@@ -34,14 +34,14 @@
   initialize();
 
   function addRotationControls() {
-    const marker = "data-hls-giro";
+    const marker = "data-hls-rotate";
     document.documentElement.setAttribute(marker, "");
     video.setAttribute(marker, "");
 
     let angle = 0;
     let layoutFrame;
     const toolbar = document.createElement("div");
-    toolbar.id = "hls-giro-tools";
+    toolbar.id = "hls-rotate-tools";
     toolbar.hidden = true;
     toolbar.innerHTML = `
       <div class="controls" role="group">
@@ -87,11 +87,11 @@
 
       const style = document.createElement("style");
       style.textContent = `
-        :host([data-hls-giro-rotated][data-hls-giro-fixed-controls]) .media-controls-container {
+        :host([data-hls-rotate-rotated][data-hls-rotate-fixed-controls]) .media-controls-container {
           transform-origin: center !important;
-          transform: scale(calc(1 / var(--giro-scale)))
-            rotate(calc(-1 * var(--giro-angle)))
-            translate(calc(-1 * var(--giro-x)), calc(-1 * var(--giro-y))) !important;
+          transform: scale(calc(1 / var(--rotate-scale)))
+            rotate(calc(-1 * var(--rotate-angle)))
+            translate(calc(-1 * var(--rotate-x)), calc(-1 * var(--rotate-y))) !important;
         }
       `;
       root.append(style);
@@ -109,7 +109,7 @@
 
     function layout() {
       layoutFrame = undefined;
-      video.removeAttribute("data-hls-giro-rotated");
+      video.removeAttribute("data-hls-rotate-rotated");
       if (angle === 0 || !video.videoWidth || !video.videoHeight) return;
 
       // Media documents and :fullscreen can impose their own video box.
@@ -130,11 +130,11 @@
       const x = (viewportWidth - box.width) / 2 - box.left;
       const y = (viewportHeight - box.height) / 2 - box.top;
 
-      video.style.setProperty("--giro-x", `${x}px`);
-      video.style.setProperty("--giro-y", `${y}px`);
-      video.style.setProperty("--giro-scale", wantedFit / currentFit);
-      video.style.setProperty("--giro-angle", `${angle}deg`);
-      video.setAttribute("data-hls-giro-rotated", "");
+      video.style.setProperty("--rotate-x", `${x}px`);
+      video.style.setProperty("--rotate-y", `${y}px`);
+      video.style.setProperty("--rotate-scale", wantedFit / currentFit);
+      video.style.setProperty("--rotate-angle", `${angle}deg`);
+      video.setAttribute("data-hls-rotate-rotated", "");
     }
 
     function scheduleLayout() {
@@ -180,12 +180,12 @@
     }
 
     function setFixedControls(enabled) {
-      video.toggleAttribute("data-hls-giro-fixed-controls", enabled);
+      video.toggleAttribute("data-hls-rotate-fixed-controls", enabled);
       fixedControlsButton.setAttribute("aria-pressed", String(enabled));
     }
 
     function toggleFixedControls() {
-      setFixedControls(!video.hasAttribute("data-hls-giro-fixed-controls"));
+      setFixedControls(!video.hasAttribute("data-hls-rotate-fixed-controls"));
     }
 
     const actions = {

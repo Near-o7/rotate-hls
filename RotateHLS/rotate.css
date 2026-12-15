@@ -1,22 +1,22 @@
-html[data-hls-giro] {
+html[data-hls-rotate] {
   overflow: hidden !important;
 }
 
-video[data-hls-giro-rotated] {
+video[data-hls-rotate-rotated] {
   object-fit: contain !important;
   object-position: center !important;
   transform-origin: center !important;
   /* WebKit forces transform:none when the video itself is fullscreen. */
-  translate: var(--giro-x) var(--giro-y) !important;
-  rotate: var(--giro-angle) !important;
-  scale: var(--giro-scale) !important;
+  translate: var(--rotate-x) var(--rotate-y) !important;
+  rotate: var(--rotate-angle) !important;
+  scale: var(--rotate-scale) !important;
 }
 
-#hls-giro-tools[hidden] {
+#hls-rotate-tools[hidden] {
   display: none !important;
 }
 
-#hls-giro-tools {
+#hls-rotate-tools {
   position: fixed;
   z-index: 1;
   top: 16px;
@@ -26,7 +26,7 @@ video[data-hls-giro-rotated] {
   font: 13px system-ui, sans-serif;
 }
 
-#hls-giro-tools .controls {
+#hls-rotate-tools .controls {
   display: flex;
   align-items: center;
   gap: 4px;
@@ -37,7 +37,7 @@ video[data-hls-giro-rotated] {
   box-shadow: 0 3px 12px #0007;
 }
 
-#hls-giro-tools button {
+#hls-rotate-tools button {
   display: grid;
   place-items: center;
   min-width: 34px;
@@ -51,32 +51,32 @@ video[data-hls-giro-rotated] {
   font: 22px system-ui, sans-serif;
 }
 
-#hls-giro-tools button:hover {
+#hls-rotate-tools button:hover {
   background: #ffffff24;
 }
 
-#hls-giro-tools button[data-action="fixed-controls"] {
+#hls-rotate-tools button[data-action="fixed-controls"] {
   padding-inline: 10px;
   font: inherit;
   white-space: nowrap;
 }
 
-#hls-giro-tools button[aria-pressed="true"] {
+#hls-rotate-tools button[aria-pressed="true"] {
   background: #ffffff36;
 }
 
-#hls-giro-tools button:focus-visible {
+#hls-rotate-tools button:focus-visible {
   outline: 2px solid #9cc7ff;
   outline-offset: -2px;
 }
 
-#hls-giro-tools output {
+#hls-rotate-tools output {
   min-width: 40px;
   text-align: center;
   font-variant-numeric: tabular-nums;
 }
 
-#hls-giro-tools .status {
+#hls-rotate-tools .status {
   max-width: 230px;
   margin: 6px 0 0 auto;
   padding: 8px;
@@ -84,6 +84,6 @@ video[data-hls-giro-rotated] {
   background: #171719;
 }
 
-#hls-giro-tools .status:empty {
+#hls-rotate-tools .status:empty {
   display: none;
 }

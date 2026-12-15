@@ -1,4 +1,4 @@
-// Dibuja el logo de Giro HLS y exporta los PNG del icono de la app y de la extensión.
+// Dibuja el logo de Rotate HLS y exporta los PNG del icono de la app y de la extensión.
 // Uso, desde la raíz del proyecto:  swift macOS/generar-icono.swift
 import AppKit
 
@@ -122,6 +122,6 @@ try """
 """.write(toFile: "macOS/Assets.xcassets/Contents.json", atomically: true, encoding: .utf8)
 
 for lado in [48, 96, 128, 256, 512] {
-    try exportar(lado, a: "HLSGiro/images/icono-\(lado).png")
+    try exportar(lado, a: "RotateHLS/images/icono-\(lado).png")
 }
 print("Iconos generados.")

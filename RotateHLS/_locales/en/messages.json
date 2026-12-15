@@ -1,5 +1,5 @@
 {
-  "extName": { "message": "Giro HLS" },
+  "extName": { "message": "Rotate HLS" },
   "extDescription": { "message": "Rotates the video of .m3u8 playlists opened directly in Safari." },
   "toolbarLabel": { "message": "Video rotation" },
   "rotateLeft": { "message": "Rotate 90° left" },

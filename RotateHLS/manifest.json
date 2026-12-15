@@ -3,7 +3,7 @@
   "name": "__MSG_extName__",
   "default_locale": "en",
   "description": "__MSG_extDescription__",
-  "version": "1.6.0",
+  "version": "2.0.0",
   "icons": {
     "48": "images/icono-48.png",
     "96": "images/icono-96.png",
@@ -14,8 +14,8 @@
   "content_scripts": [
     {
       "matches": ["*://*/*.m3u8*", "*://*/*.M3u8*", "*://*/*.m3U8*", "*://*/*.M3U8*"],
-      "css": ["giro.css"],
-      "js": ["giro.js"],
+      "css": ["rotate.css"],
+      "js": ["rotate.js"],
       "run_at": "document_idle"
     }
   ]

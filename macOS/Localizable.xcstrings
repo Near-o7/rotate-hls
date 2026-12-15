@@ -2,16 +2,16 @@
   "sourceLanguage": "en",
   "version": "1.0",
   "strings": {
-    "Giro HLS": {
+    "Rotate HLS": {
       "shouldTranslate": false
     },
-    "Giro HLS for Safari": {
+    "Rotate HLS for Safari": {
       "extractionState": "manual",
       "localizations": {
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Giro HLS para Safari"
+            "value": "Rotate HLS para Safari"
           }
         }
       }
@@ -27,13 +27,13 @@
         }
       }
     },
-    "In Settings → Extensions, turn on “Giro HLS”. Allow unsigned extensions again every time you restart Safari.": {
+    "In Settings → Extensions, turn on “Rotate HLS”. Allow unsigned extensions again every time you restart Safari.": {
       "extractionState": "manual",
       "localizations": {
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "En Configuración → Extensiones, activa «Giro HLS». Vuelve a permitir extensiones sin firmar cada vez que reinicies Safari."
+            "value": "En Configuración → Extensiones, activa «Rotate HLS». Vuelve a permitir extensiones sin firmar cada vez que reinicies Safari."
           }
         }
       }
@@ -60,13 +60,13 @@
         }
       }
     },
-    "In Safari, choose Settings → Extensions. If Giro HLS doesn’t appear yet, allow unsigned extensions from the Developer tab.": {
+    "In Safari, choose Settings → Extensions. If Rotate HLS doesn’t appear yet, allow unsigned extensions from the Developer tab.": {
       "extractionState": "manual",
       "localizations": {
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "En Safari, elige Configuración → Extensiones. Si Giro HLS aún no aparece, permite las extensiones sin firmar desde la pestaña Desarrollador."
+            "value": "En Safari, elige Configuración → Extensiones. Si Rotate HLS aún no aparece, permite las extensiones sin firmar desde la pestaña Desarrollador."
           }
         }
       }
